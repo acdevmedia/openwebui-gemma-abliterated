@@ -1,5 +1,5 @@
 {
-  "name": "Open WebUI · Gemma 4 31B Abliterated",
+  "name": "Gemma 4 31B Abliterated Open WebUI One Click",
   "imageName": "ghcr.io/acdevmedia/openwebui-gemma-abliterated:4",
   "containerDiskInGb": 30,
   "volumeInGb": 110,
